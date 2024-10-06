@@ -1,7 +1,5 @@
 # Introduction
 
-***
-
 The upgrade to IE Bank Corp's website is being developed to add additional functionality and improve the user experience.
 Specifically, the new features include:
 1. A homepage at the root URL of the website.
@@ -9,7 +7,6 @@ Specifically, the new features include:
 
 # Assumptions and Constraints
 
-***
 ## Assumptions
 
 * Hardware, testing environments, and third-party services needed for the project will be accessible as required.
