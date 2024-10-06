@@ -9,5 +9,7 @@ Specifically, the new features include:
 
 ## Assumptions
 
-* Hardware, testing environments, and third-party services needed for the project will be accessible as required.
-* The project will comply with current financial and data protection regulations
+* The necessary hardware and software platforms (e.g., servers, operating systems, development tools) will be available and functional.
+* Hardware, testing environments, and third-party services needed for the project will be available
+* The website will comply with current financial and data protection regulations
+* Existing technologies and frameworks will remain compatible throughout the project
