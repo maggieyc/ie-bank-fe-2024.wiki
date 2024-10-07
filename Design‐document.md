@@ -62,3 +62,37 @@ Local Environment: Deployed via local testing tools (e.g., Flask, SQLite).
 Cloud and UAT Environments: Use Azure Pipelines to deploy code from GitHub to Azure App Service and Azure Database.
 * Monitoring:
 Use Azure Application Insights to monitor the app’s performance and logs in all environments.
+
+# Functional Requirements
+1. Create account
+2. Edit Account
+3. Delete Account
+4. Country Feature
+5. Currency type
+6. Account Name
+7. Display Account
+8. 
+
+# Non-Functional Requirements
+## Security
+1. Data Encryption
+https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
+
+2. Network Security
+Private access: You can deploy your server into an Azure virtual network. Azure virtual networks help provide private and secure network communication. Resources in a virtual network can communicate through private IP addresses. For more information, see the [networking overview for Azure Database for PostgreSQL - Flexible Server](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-networking).
+
+3. Backups
+
+4.
+
+5.
+
+## Availability and Reliability
+
+## Recoverability
+
+## Business Continuity
+
+## Cost Management
+
+## System Maintenance and Support
