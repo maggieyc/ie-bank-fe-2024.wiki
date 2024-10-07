@@ -30,3 +30,35 @@ Specifically, the new features include:
 * The application must implement secure coding practices and meet the organization's security standards, including encryption and secure authentication mechanisms.
 * The software must comply with all relevant banking regulations, including data protection laws (e.g., GDPR) for managing customer data.
 These points outline the clear constraints on the design and development of the software.
+
+# General System Description
+## System Context
+1. Frontend
+* Function: Is the user interface and manages any actions and interactions. Communicates with backend to create and manage bank accounts
+* Interface: REST API
+2. Backend
+* Function: Handles business logic and manages communication to frontend and database.
+* Interface: REST API, SQLAlchemy ORM
+3. Database
+* Function: Stores the account data of IE Bank Corp.
+* Interface: SQLAlchemy
+
+## Infrastructure Architecture Design
+
+
+## Environments Design
+1. Local Development Environment: The purpose of this environment is for developers to program locally. The local environment uses Flask, SQLAlchemy and SQLite.
+
+2. Cloud Development Environment: This environment is used for cloud-based development and testing. The components of this environment include....
+
+3. UAT Environment: Used by business analysts and users to test if the features work as expected. ....
+
+## Release strategy
+Version Control:
+* Use GitHub Flow for branch-based development. All changes are made through feature branches, merged into the main branch after code review.
+*Continuous Integration (CI): Code is automatically tested using unit and functional tests for the backend before it is deployed.
+* Deployment:
+Local Environment: Deployed via local testing tools (e.g., Flask, SQLite).
+Cloud and UAT Environments: Use Azure Pipelines to deploy code from GitHub to Azure App Service and Azure Database.
+* Monitoring:
+Use Azure Application Insights to monitor the app’s performance and logs in all environments.
