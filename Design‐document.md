@@ -71,7 +71,9 @@ Use Azure Application Insights to monitor the app’s performance and logs in al
 5. Currency type
 6. Account Name
 7. Display Account
-8. 
+8. Performance?
+9. Error handling?
+10. .....
 
 # Non-Functional Requirements
 ## Security
