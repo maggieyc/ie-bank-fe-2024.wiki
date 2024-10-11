@@ -65,19 +65,33 @@ Use Azure Application Insights to monitor the app’s performance and logs in al
 
 # Functional Requirements
 FR1. Create Account: When the user clicks "Create Account," a popup will appear displaying the fields: "Account Name," "Currency," "Account Type," "Email," and "Country." The user can enter the required information for each field. If the information is valid, the account will be created once they click "Submit."
+
 FR2. Edit Account: If the user clicks on the edit button for an account, a popup will appear, allowing the user to edit the "Account Name" and "Contact Information." The user can modify the information in either field. If the information is valid, the account will be updated once they click "Submit."
+
 FR3. Account Name Verification: If the user tries to create or edit an account with an empty account name, an error message will appear after they click "Submit," and the account will not be created or updated.
+
 FR4. Currency Verification: If the user tries to create or edit an account with a currency that is not "€" or "$", an error message will appear after they click "Submit," and the account will not be created or updated.
+
 FR5. Account Type Verification: If the user tries to create or edit an account without selecting an account type, an error message will appear after they click "Submit," and the account will not be created or updated.
+
 FR6. Country Verification: If the user does not enter a valid country, an error message will appear after they click "Submit," and the account will not be created or updated.
+
 FR7. Email Verification: If the user enters an email that is not in a valid format, an error message will appear after they click "Submit," and the account will not be created or updated.
+
 FR8. Delete Account Confirmation: If the user clicks "Delete" on an account, a popup will appear asking if the user is sure they want to delete the account.
+
 FR9. Delete Account: If the user clicks "Delete" on an account and confirms by clicking "Yes" on the popup, the account will be deleted from the accounts list.
+
 FR10. Display Account: After creating, editing, and deleting accounts, the list of accounts is updated on the accounts page.
+
 FR11. Accounts Details:
+
 FR12. Filter Accounts:
+
 FR13. Sort Accounts:
+
 FR14. Homepage: The user will see a Homepage at the root URL of the app. The homepage will display the name of the bank. The homepage will have a menu which contains a link to the accounts page.
+
 FR15. Link to Accounts Page: Once the user clicks on "Accounts", the user will be redirected to the accounts page of the app.
 
 
