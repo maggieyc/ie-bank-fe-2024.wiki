@@ -1,9 +1,9 @@
 # Introduction
 
-The upgrade to IE Bank Corp's website is being developed to add additional functionality and improve the user experience.
+This upgrade to IE Bank Corp's website is being developed to add additional functionality and improve the user experience.
 Specifically, the new features include:
 1. A homepage at the root URL of the website.
-2. An additional field ("country") in the account creation page. This will allow the user to specify the country associated with their bank account.
+2. An additional field ("country") in the account creation page, that will allow the user to specify the country associated with their bank account.
 
 # Assumptions and Constraints
 
@@ -78,21 +78,27 @@ FR6. Country Verification: If the user does not enter a valid country, an error 
 
 FR7. Email Verification: If the user enters an email that is not in a valid format, an error message will appear after they click "Submit," and the account will not be created or updated.
 
-FR8. Delete Account Confirmation: If the user clicks "Delete" on an account, a popup will appear asking if the user is sure they want to delete the account.
+FR8. Account Status: By default, all new accounts created are Active.
 
-FR9. Delete Account: If the user clicks "Delete" on an account and confirms by clicking "Yes" on the popup, the account will be deleted from the accounts list.
+FR9. Account Balance: By default, all new accounts created have a balance of 0.
 
-FR10. Display Account: After creating, editing, and deleting accounts, the list of accounts is updated on the accounts page.
+FR10. Account Number: All accounts have a unique account number, generated upon creation.
 
-FR11. Accounts Details:
+FR11. Delete Account Confirmation: If the user clicks "Delete" on an account, a popup will appear asking if the user is sure they want to delete the account.
 
-FR12. Filter Accounts:
+FR12. Delete Account: If the user clicks "Delete" on an account and confirms by clicking "Yes" on the popup, the account will be deleted from the accounts list.
 
-FR13. Sort Accounts:
+FR13. Display Account: After creating, editing, and deleting accounts, the list of accounts is updated on the accounts page. The list will show the "Account Name", "Account Number", "Account Balance", "Account Currency", "Account Status" and "Actions" for each account.
 
-FR14. Homepage: The user will see a Homepage at the root URL of the app. The homepage will display the name of the bank. The homepage will have a menu which contains a link to the accounts page.
+FR14. Accounts Details: Clicking on an account in the Accounts list, will open a popup giving the more information about the specific account.
 
-FR15. Link to Accounts Page: Once the user clicks on "Accounts", the user will be redirected to the accounts page of the app.
+FR15. Filter Accounts:
+
+FR16. Sort Accounts:
+
+FR17. Homepage: The user will see a Homepage at the root URL of the app. The homepage will display the name of the bank. The homepage will have a menu which contains a link to the accounts page.
+
+FR18. Link to Accounts Page: Once the user clicks on "Accounts", the user will be redirected to the accounts page of the app.
 
 
 
