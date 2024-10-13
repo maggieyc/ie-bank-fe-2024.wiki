@@ -33,15 +33,6 @@ These points outline the clear constraints on the design and development of the 
 
 # General System Description
 ## System Context
-1. Frontend
-* Function: Is the user interface and manages any actions and interactions. Communicates with backend to create and manage bank accounts
-* Interface: REST API
-2. Backend
-* Function: Handles business logic and manages communication to frontend and database.
-* Interface: REST API, SQLAlchemy ORM
-3. Database
-* Function: Stores the account data of IE Bank Corp.
-* Interface: SQLAlchemy
 
 ## Infrastructure Architecture Design
 
