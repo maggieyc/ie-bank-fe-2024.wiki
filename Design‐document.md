@@ -36,18 +36,6 @@ Specifically, the new features include:
 
 # General System Description
 
-## System Context
-Frontend
-* User interface to create, view, edit, and delete accounts.
-
-Backend
-* Manage account management API
-* Handles business logic for transactions.
-* Input validation
-
-Database
-* Store account data
-
 ## Infrastructure Architecture Design
 ![IMG_BE5C7F894F67-1](https://github.com/user-attachments/assets/6d71fbcd-8abb-43a0-bf98-9ded846f65ca)
 
