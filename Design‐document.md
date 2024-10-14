@@ -101,12 +101,11 @@ FR17. Back to Homepage: Once the user clicks on the button "Back to Homepage" lo
 ![IMG_1427](https://github.com/user-attachments/assets/be65f68e-a5d9-497f-a8be-0ceade4d71de)
 
 #Software Quality Assurance (SQA) requirements
+Framework: Pytest
+Database: In-memory SQLite for isolated testing.
+
 ## Test plan
-Tools:
-* Testing Framework: Pytest
-* Database: In-memory SQLite for isolated testing.
-Test Plan Overview
-* Functional Tests
+Functional Tests
 1. test_hello_world(client)
 2. test_skull(client)
 3. test_get_accounts(client)
@@ -117,7 +116,7 @@ Test Plan Overview
 8. test_update_account(client)
 9. test_delete_account(client)
 
-* Unit Tests
+Unit Tests
 1. test_create_account()
 2. test_currency()
 3. test_empty_name()
