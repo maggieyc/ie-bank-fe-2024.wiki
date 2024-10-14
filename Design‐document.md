@@ -16,20 +16,25 @@ Specifically, the new features include:
 
 ## Constraints
 
-* Programming language: Vue.js
-* The system must comply with GDPR and financial industry standards for data protection.
-* The software must meet internal standards for deployment and monitoring using Azure.
-* The project must be completed within the timeline defined by the IT director, including new features and the UAT deployment.
-* The project must operate within the predefined budget, covering development, infrastructure, and Azure services.
-* The backend must be developed in Python using Flask and SQLAlchemy.
-* The frontend must be developed using Node.js.
+*Programming languages: 
+** The frontend must be developed using Vue.js, Node.js
+** The backend must be developed in Python using Flask and SQLAlchemy.
+
 * Development Tools:
 ** GitHub must be used for version control with GitHub Flow as the branching strategy.
 ** Azure must be used for hosting and monitoring, with Azure Application Insights required for application monitoring.
-** A valid Azure Service Principal is required to access Azure resources.
-* The application must implement secure coding practices and meet the organization's security standards, including encryption and secure authentication mechanisms.
-* The software must comply with all relevant banking regulations, including data protection laws (e.g., GDPR) for managing customer data.
-These points outline the clear constraints on the design and development of the software.
+
+* Hardware
+** he solution must utilize Azure PostgreSQL Flexible Server with the Burstable Standard_B1ms tier, which includes a maximum of 1 vCore, 2 GiB of memory, and 640 max IOPS. 
+** The Azure App Service Plan for Linux must use the Basic Service Plan B1, featuring 1 vCore and 1.75 GiB of memory.
+
+* Schedule
+**Completion of the database schema design by [insert date].
+**Deployment of the initial version of the application to the UAT environment by [insert date].
+**Final testing and user acceptance testing (UAT) to be completed by [insert date].
+
+* Budget
+**Azure PostgreSQL Flexible Server (Burstable Standard_B1ms) and Azure App Service Plan (Basic B1) costs must not exceed [insert budget limit] per month.
 
 # General System Description
 ## System Context
@@ -38,11 +43,9 @@ These points outline the clear constraints on the design and development of the 
 ![IMG_BE5C7F894F67-1](https://github.com/user-attachments/assets/6d71fbcd-8abb-43a0-bf98-9ded846f65ca)
 
 ## Environments Design
-1. Local Development Environment: The purpose of this environment is for developers to program locally. The local environment uses Flask, SQLAlchemy and SQLite.
+1. Development Environment: The purpose of this environment is for developers to program locally. The local environment uses Flask, SQLAlchemy and SQLite.
 
-2. Cloud Development Environment: This environment is used for cloud-based development and testing. The components of this environment include....
-
-3. UAT Environment: Used by business analysts and users to test if the features work as expected. ....
+2. UAT Environment: Used by business analysts and users to test if the features work as expected. ....
 
 ## Release strategy
 Version Control:
