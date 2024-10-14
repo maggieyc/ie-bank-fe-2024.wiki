@@ -35,7 +35,7 @@ These points outline the clear constraints on the design and development of the 
 ## System Context
 
 ## Infrastructure Architecture Design
-
+![IMG_BE5C7F894F67-1](https://github.com/user-attachments/assets/6d71fbcd-8abb-43a0-bf98-9ded846f65ca)
 
 ## Environments Design
 1. Local Development Environment: The purpose of this environment is for developers to program locally. The local environment uses Flask, SQLAlchemy and SQLite.
