@@ -100,7 +100,7 @@ FR17. Back to Homepage: Once the user clicks on the button "Back to Homepage" lo
 ## Data Flow Diagram
 ![IMG_1427](https://github.com/user-attachments/assets/be65f68e-a5d9-497f-a8be-0ceade4d71de)
 
-#Software Quality Assurance (SQA) requirements
+# Software Quality Assurance (SQA) requirements
 Framework: Pytest
 Database: In-memory SQLite for isolated testing.
 
