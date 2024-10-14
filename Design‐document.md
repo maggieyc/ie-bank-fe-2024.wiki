@@ -15,23 +15,22 @@ Specifically, the new features include:
 * Existing technologies and frameworks will remain compatible throughout the project
 
 ## Constraints
+Programming languages: 
+* The frontend will be developed using Vue.js and Node.js
+* The backend will be developed in Python using Flask and SQLAlchemy.
 
-*Programming languages: 
-** The frontend will be developed using Vue.js and Node.js
-** The backend will be developed in Python using Flask and SQLAlchemy.
+Development Tools:
+* GitHub must be used for version control with GitHub Flow as the branching strategy.
+* Azure must be used for hosting and monitoring
 
-* Development Tools:
-** GitHub must be used for version control with GitHub Flow as the branching strategy.
-** Azure must be used for hosting and monitoring
+Hardware:
+* The solution will utilize Azure PostgreSQL Flexible Server with the Burstable Standard_B1ms tier, which includes a maximum of 1 vCore, 2 GiB of memory, and 640 max IOPS. 
+* The Azure App Service Plan for Linux must use the Basic Service Plan B1, which has 1 vCore and 1.75 GiB of memory.
 
-* Hardware:
-** The solution will utilize Azure PostgreSQL Flexible Server with the Burstable Standard_B1ms tier, which includes a maximum of 1 vCore, 2 GiB of memory, and 640 max IOPS. 
-** The Azure App Service Plan for Linux must use the Basic Service Plan B1, which has 1 vCore and 1.75 GiB of memory.
+Schedule:
+*Deployment of the initial version of the application to the UAT environment by October 14, 2024.
 
-* Schedule
-**Deployment of the initial version of the application to the UAT environment by October 14, 2024.
-
-* Budget
+* Budget:
 **Azure PostgreSQL Flexible Server (Burstable Standard_B1ms) and Azure App Service Plan (Basic B1) costs must not exceed $25.55 per month.
 
 # General System Description
@@ -89,20 +88,6 @@ FR16. Link to Accounts Page: Once the user clicks on the button "Go to Accounts"
 
 FR17. Back to Homepage: Once the user clicks on the button "Back to Homepage" located on the accounts page, the user will be redirected to the homepage.
 
-
-# Non-Functional Requirements
-## Security
-
-## Availability and Reliability
-
-## Recoverability
-
-## Business Continuity
-
-## Cost Management
-
-## System Maintenance and Support
-
 # Software Modelling
 ## Use case and Sequential Models
 ![IMG_1425](https://github.com/user-attachments/assets/7e1079e0-c40e-495a-bd91-7e278de8af5d)
@@ -115,3 +100,27 @@ FR17. Back to Homepage: Once the user clicks on the button "Back to Homepage" lo
 ## Data Flow Diagram
 ![IMG_1427](https://github.com/user-attachments/assets/be65f68e-a5d9-497f-a8be-0ceade4d71de)
 
+#Software Quality Assurance (SQA) requirements
+## Test plan
+Tools:
+* Testing Framework: Pytest
+* Database: In-memory SQLite for isolated testing.
+Test Plan Overview
+* Functional Tests
+1. test_hello_world(client)
+2. test_skull(client)
+3. test_get_accounts(client)
+4. test_dummy_wrong_path()
+5. test_create_account(client)
+6. test_get_accounts(client)
+7. test_get_single_account(client)
+8. test_update_account(client)
+9. test_delete_account(client)
+
+* Unit Tests
+1. test_create_account()
+2. test_currency()
+3. test_empty_name()
+4. test_default_values()
+5. test_account_creation_missing_required_fields()
+6. test_duplicate_account_number(test_client)
