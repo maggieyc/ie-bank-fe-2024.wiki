@@ -28,10 +28,10 @@ Hardware:
 * The Azure App Service Plan for Linux must use the Basic Service Plan B1, which has 1 vCore and 1.75 GiB of memory.
 
 Schedule:
-*Deployment of the initial version of the application to the UAT environment by October 14, 2024.
+* Deployment of the initial version of the application to the UAT environment by October 14, 2024.
 
-* Budget:
-**Azure PostgreSQL Flexible Server (Burstable Standard_B1ms) and Azure App Service Plan (Basic B1) costs must not exceed $25.55 per month.
+Budget:
+* Azure PostgreSQL Flexible Server (Burstable Standard_B1ms) and Azure App Service Plan (Basic B1) costs must not exceed $25.55 per month.
 
 # General System Description
 
