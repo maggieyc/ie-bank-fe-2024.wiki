@@ -115,3 +115,16 @@ Private access: You can deploy your server into an Azure virtual network. Azure 
 ## Cost Management
 
 ## System Maintenance and Support
+
+# Software Modelling
+## Use case and Sequential Models
+![IMG_1425](https://github.com/user-attachments/assets/7e1079e0-c40e-495a-bd91-7e278de8af5d)
+![IMG_1424](https://github.com/user-attachments/assets/2fed7bb4-2aaa-4f1d-a4af-8db5ef655555)
+![IMG_1423](https://github.com/user-attachments/assets/af834ab6-c302-4feb-b112-127307c89b03)
+
+## Entity Relationship Diagram
+![IMG_1426](https://github.com/user-attachments/assets/af4458c7-1212-47cd-a3b9-a36a07bf0108)
+
+## Data Flow Diagram
+![IMG_1427](https://github.com/user-attachments/assets/be65f68e-a5d9-497f-a8be-0ceade4d71de)
+
