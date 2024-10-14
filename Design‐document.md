@@ -17,45 +17,54 @@ Specifically, the new features include:
 ## Constraints
 
 *Programming languages: 
-** The frontend must be developed using Vue.js, Node.js
-** The backend must be developed in Python using Flask and SQLAlchemy.
+** The frontend will be developed using Vue.js and Node.js
+** The backend will be developed in Python using Flask and SQLAlchemy.
 
 * Development Tools:
 ** GitHub must be used for version control with GitHub Flow as the branching strategy.
-** Azure must be used for hosting and monitoring, with Azure Application Insights required for application monitoring.
+** Azure must be used for hosting and monitoring
 
-* Hardware
-** he solution must utilize Azure PostgreSQL Flexible Server with the Burstable Standard_B1ms tier, which includes a maximum of 1 vCore, 2 GiB of memory, and 640 max IOPS. 
-** The Azure App Service Plan for Linux must use the Basic Service Plan B1, featuring 1 vCore and 1.75 GiB of memory.
+* Hardware:
+** The solution will utilize Azure PostgreSQL Flexible Server with the Burstable Standard_B1ms tier, which includes a maximum of 1 vCore, 2 GiB of memory, and 640 max IOPS. 
+** The Azure App Service Plan for Linux must use the Basic Service Plan B1, which has 1 vCore and 1.75 GiB of memory.
 
 * Schedule
-**Completion of the database schema design by [insert date].
-**Deployment of the initial version of the application to the UAT environment by [insert date].
-**Final testing and user acceptance testing (UAT) to be completed by [insert date].
+**Deployment of the initial version of the application to the UAT environment by October 14, 2024.
 
 * Budget
-**Azure PostgreSQL Flexible Server (Burstable Standard_B1ms) and Azure App Service Plan (Basic B1) costs must not exceed [insert budget limit] per month.
+**Azure PostgreSQL Flexible Server (Burstable Standard_B1ms) and Azure App Service Plan (Basic B1) costs must not exceed $25.55 per month.
 
 # General System Description
+
 ## System Context
+Frontend
+* User interface to create, view, edit, and delete accounts.
+
+Backend
+* Manage account management API
+* Handles business logic for transactions.
+* Input validation
+
+Database
+* Store account data
 
 ## Infrastructure Architecture Design
 ![IMG_BE5C7F894F67-1](https://github.com/user-attachments/assets/6d71fbcd-8abb-43a0-bf98-9ded846f65ca)
 
 ## Environments Design
-1. Development Environment: The purpose of this environment is for developers to program locally. The local environment uses Flask, SQLAlchemy and SQLite.
-
-2. UAT Environment: Used by business analysts and users to test if the features work as expected. ....
+1. Local Development Environment:Allows developers build, test, and debug locally. Facilitating rapid iteration and testing of new features before deployment. The local environment uses Flask, SQLAlchemy and SQLite.
+2. Cloud Development Environment: The cloud development environment replicates the production environment in Azure, allowing for testing and integration of the application in a cloud setting. This environment is used for staging and preparing the application for deployment to production.
+3. UAT Environment: The UAT environment is where end users validate the application to ensure it meets business requirements and is ready for production. It simulates the production environment as closely as possible.
 
 ## Release strategy
 Version Control:
-* Use GitHub Flow for branch-based development. All changes are made through feature branches, merged into the main branch after code review.
-*Continuous Integration (CI): Code is automatically tested using unit and functional tests for the backend before it is deployed.
-* Deployment:
-Local Environment: Deployed via local testing tools (e.g., Flask, SQLite).
-Cloud and UAT Environments: Use Azure Pipelines to deploy code from GitHub to Azure App Service and Azure Database.
-* Monitoring:
-Use Azure Application Insights to monitor the app’s performance and logs in all environments.
+* GitHub Flow/Github Feature Branching: All changes are made through feature branches, merged into the main branch after code review.
+Continuous Integration (CI): 
+* Code is automatically tested using unit and functional tests for the backend during the build phase.
+* The pytest framework will be used to validate new code and ensure existing features remain intact.
+Deployment:
+* The deployment process follows a sequence from Local to Cloud to User Acceptance Testing (UAT).
+* Cloud and UAT Environments will be deployed using Azure Pipelines and Github Actions.
 
 # Functional Requirements
 FR1. Create Account: When the user clicks "Create Account," a popup will appear displaying the fields: "Account Name," "Currency," "Account Type," "Email," and "Country." The user can enter the required information for each field. If the information is valid, the account will be created once they click "Submit."
@@ -93,21 +102,8 @@ FR16. Link to Accounts Page: Once the user clicks on the button "Go to Accounts"
 FR17. Back to Homepage: Once the user clicks on the button "Back to Homepage" located on the accounts page, the user will be redirected to the homepage.
 
 
-
-
 # Non-Functional Requirements
 ## Security
-1. Data Encryption
-https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
-
-2. Network Security
-Private access: You can deploy your server into an Azure virtual network. Azure virtual networks help provide private and secure network communication. Resources in a virtual network can communicate through private IP addresses. For more information, see the [networking overview for Azure Database for PostgreSQL - Flexible Server](https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-networking).
-
-3. Backups
-
-4.
-
-5.
 
 ## Availability and Reliability
 
